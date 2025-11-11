@@ -1,0 +1,11 @@
+H:\Visual Studio 2022\Projects\ProjetoCrudVarejo\ProjetoCrudVarejo\bin\Debug\ProjetoCrudVarejo.exe.config
+H:\Visual Studio 2022\Projects\ProjetoCrudVarejo\ProjetoCrudVarejo\bin\Debug\ProjetoCrudVarejo.exe
+H:\Visual Studio 2022\Projects\ProjetoCrudVarejo\ProjetoCrudVarejo\bin\Debug\ProjetoCrudVarejo.pdb
+H:\Visual Studio 2022\Projects\ProjetoCrudVarejo\ProjetoCrudVarejo\obj\Debug\ProjetoCrudVarejo.csproj.AssemblyReference.cache
+H:\Visual Studio 2022\Projects\ProjetoCrudVarejo\ProjetoCrudVarejo\obj\Debug\ProjetoCrudVarejo.frmCliente.resources
+H:\Visual Studio 2022\Projects\ProjetoCrudVarejo\ProjetoCrudVarejo\obj\Debug\ProjetoCrudVarejo.frmPrincipal.resources
+H:\Visual Studio 2022\Projects\ProjetoCrudVarejo\ProjetoCrudVarejo\obj\Debug\ProjetoCrudVarejo.Properties.Resources.resources
+H:\Visual Studio 2022\Projects\ProjetoCrudVarejo\ProjetoCrudVarejo\obj\Debug\ProjetoCrudVarejo.csproj.GenerateResource.cache
+H:\Visual Studio 2022\Projects\ProjetoCrudVarejo\ProjetoCrudVarejo\obj\Debug\ProjetoCrudVarejo.csproj.CoreCompileInputs.cache
+H:\Visual Studio 2022\Projects\ProjetoCrudVarejo\ProjetoCrudVarejo\obj\Debug\ProjetoCrudVarejo.exe
+H:\Visual Studio 2022\Projects\ProjetoCrudVarejo\ProjetoCrudVarejo\obj\Debug\ProjetoCrudVarejo.pdb
